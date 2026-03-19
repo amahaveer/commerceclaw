@@ -1,0 +1,41 @@
+{
+  "name": "commerceclaw",
+  "version": "0.1.0",
+  "description": "CommerceClaw — Open-source, zero-cost agentic commerce platform powered by local LLM + CommerceTools MCP. The open alternative to Salesforce AgentForce.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "commerceclaw": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "chat": "node src/index.js chat",
+    "setup": "node src/index.js setup"
+  },
+  "keywords": [
+    "ecommerce",
+    "ai-agent",
+    "commercetools",
+    "openclaw",
+    "mcp",
+    "ollama",
+    "agentic-commerce",
+    "open-source"
+  ],
+  "author": "CommerceClaw Contributors",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.9.0",
+    "chalk": "^5.4.1",
+    "commander": "^13.1.0",
+    "dotenv": "^16.4.7",
+    "inquirer": "^12.4.2",
+    "node-fetch": "^3.3.2",
+    "ora": "^8.1.1",
+    "readline": "^1.3.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
